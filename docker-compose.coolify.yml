@@ -2,7 +2,7 @@ services:
   gateway:
     # Imagen oficial publicada por NousResearch (Docker Hub), pinneada por tag.
     # Antes se construía desde este repo (build: .); el código del fork ya no se usa.
-    image: nousresearch/hermes-agent:v0.22.5
+    image: nousresearch/hermes-agent:v1.0.6
     container_name: hermes
     restart: unless-stopped
     volumes:
